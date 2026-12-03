@@ -30,6 +30,7 @@
     "electron-updater": "6.8.9"
   },
   "overrides": {
+    "tar": "8.0.0",
     "node-gyp": {
       "undici": "6.29.1"
     },
